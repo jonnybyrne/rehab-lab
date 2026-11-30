@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="scene-art" data-art="opening" viewBox="0 0 1200 760" role="img" aria-label="One elbow on an exam table shown at three speeds: a slow ghost travelling to full range, a fast ghost caught mid arc, and a third stopped against a wall">
+<defs>
+<linearGradient id="p451tBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF7EC"/><stop offset="1" stop-color="#E7EFE3"/></linearGradient>
+</defs>
+<rect width="1200" height="760" fill="url(#p451tBg)"/>
+<circle cx="620" cy="370" r="305" fill="#DCE8DC" opacity=".55"/>
+<g stroke-linecap="round">
+<line x1="70" y1="180" x2="300" y2="180" stroke="#2E6E63" stroke-width="9" opacity=".55"/>
+<line x1="70" y1="214" x2="270" y2="214" stroke="#2E6E63" stroke-width="9" opacity=".4"/>
+<line x1="70" y1="248" x2="240" y2="248" stroke="#2E6E63" stroke-width="9" opacity=".28"/>
+<line x1="70" y1="330" x2="190" y2="330" stroke="#D9481C" stroke-width="9" opacity=".75"/>
+<line x1="70" y1="358" x2="205" y2="358" stroke="#D9481C" stroke-width="9" opacity=".6"/>
+<line x1="70" y1="386" x2="180" y2="386" stroke="#D9481C" stroke-width="9" opacity=".45"/>
+<line x1="70" y1="414" x2="215" y2="414" stroke="#D9481C" stroke-width="9" opacity=".3"/>
+</g>
+<ellipse cx="620" cy="600" rx="430" ry="30" fill="#26302A" opacity=".08"/>
+<rect x="150" y="520" width="900" height="26" rx="13" fill="#8A6F4D"/>
+<rect x="150" y="498" width="900" height="26" rx="13" fill="#B99B6B"/>
+<rect x="205" y="546" width="26" height="90" rx="10" fill="#6E573C"/>
+<rect x="965" y="546" width="26" height="90" rx="10" fill="#6E573C"/>
+<rect x="168" y="452" width="300" height="56" rx="28" fill="#7A8FA6"/>
+<rect x="168" y="486" width="300" height="22" rx="11" fill="#68809A"/>
+<circle cx="180" cy="462" r="31" fill="#D9A066"/>
+<path d="M150 458a31 31 0 0 1 58-8l-8 10a22 22 0 0 0-42 4z" fill="#4A3A28"/>
+<path d="M655 250a255 255 0 0 1 250 262" fill="none" stroke="#26302A" stroke-width="3" stroke-dasharray="4 10" opacity=".3"/>
+<line x1="470" y1="492" x2="655" y2="503" stroke="#7A8FA6" stroke-width="42" stroke-linecap="round"/>
+<line x1="520" y1="495" x2="655" y2="503" stroke="#D9A066" stroke-width="33" stroke-linecap="round"/>
+<g stroke-linecap="round" opacity=".5">
+<line x1="655" y1="503" x2="908" y2="516" stroke="#2E6E63" stroke-width="29"/>
+<line x1="655" y1="503" x2="806" y2="352" stroke="#D9481C" stroke-width="29"/>
+<line x1="655" y1="503" x2="862" y2="428" stroke="#9A6B1F" stroke-width="29"/>
+</g>
+<rect x="884" y="368" width="26" height="140" rx="6" fill="#9A6B1F" opacity=".85"/>
+<line x1="655" y1="503" x2="838" y2="410" stroke="#D9A066" stroke-width="30" stroke-linecap="round"/>
+<circle cx="846" cy="406" r="17" fill="#D9A066"/>
+<g fill="#D9481C">
+<path d="M655 462l7 22 22-9-16 17 20 8-23 3 9 21-14-16-6 22-4-23-20 10 13-19-22-4 21-7-6-22 13 17z"/>
+</g>
+<rect x="806" y="286" width="52" height="104" rx="12" fill="#3D5A80" transform="rotate(24 832 338)"/>
+<circle cx="852" cy="398" r="25" fill="#B57A4A"/>
+<circle cx="832" cy="416" r="14" fill="#B57A4A"/>
+<circle cx="700" cy="290" r="10" fill="#2E6E63" opacity=".55"/>
+<circle cx="905" cy="505" r="10" fill="#2E6E63" opacity=".8"/>
+<circle cx="806" cy="352" r="10" fill="#D9481C" opacity=".9"/>
+</svg>
