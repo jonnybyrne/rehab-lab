@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 620" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawn scene: two prescription pads on a dark teal desk. The front pad, coral edged, carries the drug's script: a large Rx symbol, the name SEMAGLUTIDE and the dose line 2.4 MG WEEKLY, a prescriber's squiggle, and a small bathroom scale drawn at its foot with its needle swung low. Behind it, a second pad in teal sits blank except for its heading, THE COUNTER-SCRIPT, and three empty ruled lines. Both pads are drawn composites; no real prescription is shown."><defs>
+<linearGradient id="x-desk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14313B"/><stop offset="1" stop-color="#0E2129"/></linearGradient>
+<linearGradient id="x-paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FDFAF1"/><stop offset="1" stop-color="#F3EAD6"/></linearGradient>
+</defs><rect x="0" y="0" width="1440" height="620" fill="url(#x-desk)"/>
+<g transform="rotate(3 1020 300)"><rect x="770" y="90" width="520" height="430" rx="14" fill="#E9F2ED"/><rect x="770" y="90" width="520" height="430" rx="14" fill="none" stroke="#2E7D74" stroke-width="6"/><rect x="806" y="150" width="448" height="10" rx="5" fill="#B9D4C6"/><rect x="806" y="216" width="448" height="10" rx="5" fill="#B9D4C6"/><rect x="806" y="282" width="448" height="10" rx="5" fill="#B9D4C6"/><text x="806" y="132" font-family="monospace" font-size="24" fill="#2E7D74">THE COUNTER-SCRIPT</text></g>
+<g><rect x="170" y="70" width="620" height="480" rx="14" fill="url(#x-paper)"/><rect x="170" y="70" width="620" height="480" rx="14" fill="none" stroke="#D95D43" stroke-width="6"/><rect x="238" y="70" width="4" height="480" fill="#D95D43" opacity=".55"/>
+<text x="300" y="215" font-family="Georgia,serif" font-size="130" fill="#A83E28">Rx</text>
+<text x="470" y="180" font-family="monospace" font-size="37" fill="#22303C">SEMAGLUTIDE</text>
+<text x="470" y="238" font-family="monospace" font-size="30" fill="#5D6470">2.4 MG WEEKLY</text>
+<rect x="300" y="300" width="420" height="9" rx="4" fill="#D8CBAE"/><rect x="300" y="352" width="340" height="9" rx="4" fill="#D8CBAE"/>
+<path d="M300 470 q40 -34 74 -6 q30 24 62 -4 q34 -30 70 -2 q30 22 58 -6" stroke="#22303C" stroke-width="5" fill="none" stroke-linecap="round"/>
+<g><rect x="586" y="392" width="150" height="96" rx="16" fill="#31456E"/><path d="M616 440 A45 45 0 0 1 706 440" fill="none" stroke="#F8F2E4" stroke-width="7"/><path d="M661 440 L636 420" stroke="#D95D43" stroke-width="6" stroke-linecap="round"/><circle cx="661" cy="440" r="6" fill="#F8F2E4"/></g>
+<text x="300" y="120" font-family="monospace" font-size="22" fill="#A83E28">THE DRUG'S SCRIPT</text></g>
+</svg>
