@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 620" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawn scene: one leg stands at the centre of a pale studio. Three translucent sheets float over it at angles, one violet, one teal, one amber, each printed with a different coloured territory over the same leg. A grey numb patch shows through all three sheets at the outer shin and the top of the foot. The sheets are drawn metaphors for the three maps this page tests."><defs>
+<linearGradient id="m-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3EDF7"/><stop offset="1" stop-color="#E9E2F2"/></linearGradient>
+</defs><rect x="0" y="0" width="1440" height="620" fill="url(#m-sky)"/>
+<ellipse cx="720" cy="566" rx="330" ry="30" fill="#DCD2EA"/>
+<g><rect x="586" y="26" width="230" height="520" rx="10" fill="#7C5CBF" opacity=".34" transform="rotate(-6 701 286)"/><rect x="640" y="26" width="230" height="520" rx="10" fill="#2E8C83" opacity=".34" transform="rotate(5 755 286)"/><rect x="612" y="60" width="230" height="486" rx="10" fill="#D98A2B" opacity=".30" transform="rotate(-1 727 303)"/></g>
+<g><path d="M640 60 L800 60 L806 300 L792 470 L768 540 L560 566 L556 520 L668 486 L646 300 Z" fill="#EBC39A"/><path d="M646 300 L806 300 L792 470 L768 540 L700 552 L690 470 L660 330 Z" fill="#D9A878" opacity=".45"/>
+<path d="M800 486 L884 470 L880 540 L806 552 L768 540 Z" fill="#B9B0C9"/><path d="M566 522 L668 490 L690 540 L600 560 Z" fill="#B9B0C9"/>
+<path d="M800 486 L884 470 L880 540 L806 552 L768 540 Z" fill="none" stroke="#5A4A78" stroke-width="4" stroke-dasharray="11 8"/><path d="M566 522 L668 490 L690 540 L600 560 Z" fill="none" stroke="#5A4A78" stroke-width="4" stroke-dasharray="11 8"/></g>
+<g font-family="monospace" font-size="19" fill="#54388F"><text x="130" y="180">SHEET ONE</text><text x="130" y="210">THE ROOT'S STRIPE</text></g>
+<g font-family="monospace" font-size="19" fill="#1C5F59"><text x="1080" y="180">SHEET TWO</text><text x="1080" y="210">THE NERVE'S TERRITORY</text></g>
+<g font-family="monospace" font-size="19" fill="#9C5E12"><text x="1080" y="470">AND A CARD</text><text x="1080" y="500">THAT TESTS MUSCLES</text></g>
+<g font-family="monospace" font-size="19" fill="#5A4A78"><text x="130" y="470">ONE LEG</text><text x="130" y="500">ONE NUMB PATCH</text></g>
+</svg>
